@@ -1,4 +1,4 @@
-# @appneural/plugin-ai-coding
+# @appneural/cli-plugin-ai-coding
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides AI-powered coding assistance for the Appneural platform. It
 ## Installation
 
 ```bash
-npm add @appneural/plugin-ai-coding
+npm add @appneural/cli-plugin-ai-coding
 ```
 
 ## Available Commands (using anx tools)

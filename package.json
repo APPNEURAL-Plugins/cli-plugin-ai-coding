@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-ai-coding",
+  "name": "@appneural/cli-plugin-ai-coding",
   "version": "0.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,7 @@
   "keywords": [
     "appneural",
     "plugin",
-    "plugin-ai-coding"
+    "cli-plugin-ai-coding"
   ],
   "author": "APPNEURAL",
   "license": "MIT",
