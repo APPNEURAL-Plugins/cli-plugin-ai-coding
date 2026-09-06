@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides AI-powered coding assistance for the Appneural platform. It helps users write, refactor, and analyze code efficiently using intelligent commands and automation.
+This plugin provides AI-powered coding assistance for the APPNEURAL platform. It helps users write, refactor, and analyze code efficiently using intelligent commands and automation.
 
 ## Benefits
 
